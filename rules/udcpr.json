@@ -1,0 +1,234 @@
+{
+  "name": "Maharashtra UDCPR 2020",
+  "short": "UDCPR",
+  "edition": "Updated as on 30 January 2025",
+  "source": "https://cidco.maharashtra.gov.in/Upload/20260605160755069.pdf",
+  "scope": "Detached individual houses up to G+2, outside congested areas, not on a national or state highway, flat roof, rooms without air conditioning. Greater Mumbai and some other areas follow different rules.",
+  "margins": {
+    "reg": "6.2.1, Table 6-D",
+    "page": 130,
+    "title": "Building too close to the boundary",
+    "rule": "Keep the listed open space between the building and each plot boundary. It depends on the width of the road.",
+    "rows": [
+      {
+        "under": 15,
+        "front": 3.0,
+        "side": 1.5,
+        "rear": 1.5,
+        "maxFloors": 3,
+        "page": 131
+      },
+      {
+        "under": 18,
+        "front": 3.0,
+        "side": 1.5,
+        "rear": 1.5,
+        "maxFloors": 3,
+        "page": 130
+      },
+      {
+        "under": 30,
+        "front": 4.5,
+        "side": 2.0,
+        "rear": 2.0,
+        "maxHeight": 10,
+        "page": 130
+      }
+    ],
+    "topic": "boundary margins"
+  },
+  "balconyMargin": {
+    "reg": "9.14 (i)",
+    "page": 181,
+    "title": "Balcony too close to the boundary",
+    "min": 2.0,
+    "rule": "A balcony must leave at least 2.0 m of open space to the boundary in non-congested areas.",
+    "topic": "balcony margin"
+  },
+  "balconyWidth": {
+    "reg": "9.14",
+    "page": 181,
+    "title": "Balcony too shallow",
+    "min": 1.0,
+    "max": 2.0,
+    "rule": "A balcony must be 1.0 m to 2.0 m deep.",
+    "topic": "balcony depth",
+    "high": "Balcony too deep"
+  },
+  "plinth": {
+    "reg": "9.1 (i)",
+    "page": 175,
+    "title": "Plinth too low",
+    "min": 0.3,
+    "rule": "The ground floor must sit at least 30 cm above the ground around it, or more in flood areas.",
+    "topic": "plinth height"
+  },
+  "parapet": {
+    "reg": "9.22",
+    "page": 183,
+    "title": "Roof parapet too low",
+    "min": 1.0,
+    "max": 1.2,
+    "rule": "Parapets on the edge of a roof terrace must be 1.0 m to 1.2 m high.",
+    "topic": "parapet height",
+    "high": "Roof parapet too high"
+  },
+  "height": {
+    "reg": "9.2.2, Table 9-A",
+    "page": 175,
+    "title": "Ceiling too low",
+    "min": 2.75,
+    "max": 4.5,
+    "rule": "A living room or bedroom under a flat roof needs a clear height of 2.75 m to 4.5 m.",
+    "topic": "ceiling height",
+    "high": "Ceiling too high"
+  },
+  "kitchenHeight": {
+    "reg": "9.3.2",
+    "page": 176,
+    "title": "Kitchen ceiling too low",
+    "min": 2.75,
+    "rule": "A kitchen needs 2.75 m from the floor to the lowest point of the ceiling.",
+    "topic": "kitchen ceiling height"
+  },
+  "wetHeight": {
+    "reg": "9.4.2",
+    "page": 176,
+    "title": "Bathroom ceiling too low",
+    "min": 2.1,
+    "rule": "A bathroom or toilet needs 2.1 m from the floor to the lowest point of the ceiling.",
+    "topic": "bathroom ceiling height"
+  },
+  "bath": {
+    "reg": "9.4.1 (i)",
+    "page": 176,
+    "title": "Bathroom too small",
+    "w": 1.0,
+    "l": 1.2,
+    "rule": "A separate bathroom must be at least 1.00 m by 1.20 m.",
+    "topic": "bathroom size"
+  },
+  "wc": {
+    "reg": "9.4.1 (ii)",
+    "page": 176,
+    "title": "Toilet too small",
+    "w": 0.9,
+    "l": 0.9,
+    "rule": "A separate toilet must be at least 0.90 m by 0.90 m.",
+    "topic": "toilet size"
+  },
+  "bathwc": {
+    "reg": "9.4.1 (iii)",
+    "page": 176,
+    "title": "Bathroom too small",
+    "w": 1.0,
+    "area": 1.5,
+    "rule": "A combined bathroom and toilet needs 1.50 sq.m and must be at least 1.00 m wide.",
+    "topic": "bathroom size"
+  },
+  "light": {
+    "reg": "9.20.1 (i), (iv)",
+    "page": 182,
+    "title": "Not enough window",
+    "share": 0.1,
+    "rule": "Openings, not counting doors, must add up to at least one tenth of the floor area in living rooms, bedrooms and kitchens. For a kitchen, 1.0 sq.m is also accepted.",
+    "topic": "window area"
+  },
+  "depth": {
+    "reg": "9.20.1 (ii)",
+    "page": 182,
+    "title": "Part of the room is too far from a window",
+    "max": 7.5,
+    "rule": "Any part of a room more than 7.5 m from its window does not count as lit, unless the opening is made larger in proportion.",
+    "topic": "distance from a window"
+  },
+  "wetVent": {
+    "reg": "9.4.3 (ii)",
+    "page": 176,
+    "title": "Bathroom has no proper vent",
+    "min": 0.3,
+    "side": 0.3,
+    "rule": "A bathroom or toilet needs a window or ventilator of at least 0.3 sq.m, with no side under 0.3 m, opening to a shaft or the outside.",
+    "topic": "bathroom vent"
+  },
+  "shaft": {
+    "reg": "9.20.2, Table 9-C",
+    "page": 182,
+    "title": "Ventilation shaft too small",
+    "rows": [
+      {
+        "upTo": 10,
+        "area": 1.2,
+        "w": 0.9
+      },
+      {
+        "upTo": 12,
+        "area": 2.4,
+        "w": 1.2
+      },
+      {
+        "upTo": 18,
+        "area": 4.0,
+        "w": 1.5
+      }
+    ],
+    "rule": "A ventilation shaft must meet a minimum area and width set by the building's height.",
+    "topic": "shaft size"
+  },
+  "stairWidth": {
+    "reg": "9.28.8, Table 9-G",
+    "page": 187,
+    "title": "Stairs too narrow",
+    "min": 0.75,
+    "rule": "Stairs in an individual house of up to G+2 floors must be at least 0.75 m wide.",
+    "topic": "stair width"
+  },
+  "tread": {
+    "reg": "9.29.3 (iv)",
+    "page": 188,
+    "title": "Stair treads too short",
+    "min": 0.25,
+    "rule": "Each step must be at least 25 cm deep, not counting the nosing.",
+    "topic": "step depth"
+  },
+  "riser": {
+    "reg": "9.29.3 (v)",
+    "page": 188,
+    "title": "Steps too steep",
+    "max": 0.19,
+    "rule": "Each step may rise at most 19 cm in a residential building.",
+    "topic": "step height"
+  },
+  "flight": {
+    "reg": "9.29.3 (v)",
+    "page": 188,
+    "title": "Too many steps without a landing",
+    "max": 15,
+    "rule": "One flight may have at most 15 risers.",
+    "topic": "steps per flight"
+  },
+  "exitDoor": {
+    "reg": "9.29.1 (ii)",
+    "page": 187,
+    "title": "Exit door too narrow",
+    "min": 0.9,
+    "h": 2.0,
+    "rule": "An exit doorway must be at least 90 cm wide and 200 cm high.",
+    "topic": "exit door size"
+  },
+  "wetDoor": {
+    "reg": "9.29.1 (ii)",
+    "page": 187,
+    "title": "Bathroom door too narrow",
+    "min": 0.75,
+    "rule": "Doorways to bathrooms, toilets and stores must be at least 75 cm wide.",
+    "topic": "bathroom door width"
+  },
+  "way": {
+    "reg": "9.28.1 (f)",
+    "page": 184,
+    "title": "No way out",
+    "rule": "Exits must give a continuous route to the outside. This checker applies that to every room.",
+    "topic": "way out"
+  }
+}

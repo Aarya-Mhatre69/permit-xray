@@ -1,0 +1,2 @@
+{ "name": "permit-xray", "version": "0.1.0", "private": true, "type": "module",
+  "scripts": { "samples": "node scripts/samples.mjs", "test": "node --test" } }

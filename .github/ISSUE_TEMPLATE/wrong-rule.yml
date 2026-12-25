@@ -1,0 +1,19 @@
+name: A rule is wrong or missing
+description: The checker says pass or fail and the regulation says otherwise.
+labels: [rules]
+body:
+  - type: input
+    id: rule
+    attributes:
+      label: Regulation number and page
+      placeholder: UDCPR 9.20.1 (iv), PDF page 182
+    validations: { required: true }
+  - type: textarea
+    id: says
+    attributes:
+      label: What does the regulation say, and what does the checker do?
+    validations: { required: true }
+  - type: input
+    id: link
+    attributes:
+      label: Link to the official document

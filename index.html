@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Permit X-ray</title>
+<meta name="description" content="Drop in a house plan. It stands up in 3D, shows the building rules it breaks, and repairs them.">
+<meta property="og:title" content="Permit X-ray">
+<meta property="og:description" content="Drop in a house plan. It stands up in 3D, shows the building rules it breaks, and repairs them.">
+<meta property="og:image" content="https://permit-xray.vercel.app/docs/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-6p13ug9Y/2TWPZMF0aIT0xv2TqxNkp62hhuZFDN2uAM='; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'self'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M2 14V6l6-4 6 4v8z' fill='%2312324a'/%3E%3Cpath d='M7 9h3v5H7z' fill='%23e0241b'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+</head>
+<body>
+<canvas id="view" aria-label="3D view of the plan. Drag to turn, scroll to zoom."></canvas>
+<div id="pins" aria-hidden="true"></div>
+<div id="tape" hidden></div>
+<header>
+  <p class="name">Permit X-ray</p>
+  <p class="what">Checks house plans against Maharashtra’s building rules.</p>
+  <h1 id="count">Reading the plan</h1>
+  <p id="sub" aria-live="polite"></p>
+  <div id="do"><button id="fix" type="button" class="button" hidden>Fix it for me</button><button id="walls" type="button" class="plain" aria-pressed="false" hidden>Move walls</button><button id="save" type="button" class="button" hidden>Download corrected plan</button></div>
+  <div id="floors" hidden></div>
+</header>
+<div class="open">
+  <label class="button">Open a plan (.dxf)<input id="file" type="file" accept=".dxf"></label>
+  <label class="pick"><span>or try</span><select id="sample" aria-label="Sample plan">
+    <option value="" disabled hidden>a sample</option>
+    <option value="house-with-mistakes" selected>House with mistakes</option>
+    <option value="house-corrected">Same house, corrected</option>
+    <option value="cottage-missing-notes">Cottage with missing notes</option>
+  </select></label>
+</div>
+<label class="rise"><span>Paper</span><input id="rise" type="range" min="0" max="1" step="0.001" value="0" aria-label="Raise the plan from paper to 3D"><span>Building</span></label>
+<main id="sheet">
+  <section id="changes" hidden><h2></h2><p>Grey dashes on the plan show the original walls.</p><ol></ol><button id="undo" type="button" class="plain">Undo last change</button></section>
+  <ol id="list"></ol>
+  <details id="passed"><summary></summary><ul></ul></details>
+  <footer><button id="copy" type="button">Copy correction list</button><p id="scope"></p></footer>
+</main>
+<div id="drop" hidden><p>Drop the plan here</p></div>
+<div id="error" role="alert" hidden><p></p><button type="button">Close</button></div>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>

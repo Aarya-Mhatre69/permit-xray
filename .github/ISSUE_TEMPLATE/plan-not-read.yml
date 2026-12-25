@@ -1,0 +1,27 @@
+name: My plan did not open, or was read wrongly
+description: The most useful report you can make. Real drawings are how this gets better.
+labels: [bug, real plan]
+body:
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened?
+      description: Paste the message you saw, or say which room, door or measurement is wrong.
+    validations: { required: true }
+  - type: input
+    id: software
+    attributes:
+      label: Which program made the drawing?
+      placeholder: AutoCAD 2024, LibreCAD, SketchUp, ...
+  - type: textarea
+    id: file
+    attributes:
+      label: The drawing, if you may share it
+      description: This page is public. Remove names, addresses and survey numbers first, and only share a plan you have permission to share. Zip the DXF to attach it. A small part that shows the problem is enough.
+  - type: checkboxes
+    id: ok
+    attributes:
+      label: Before you post
+      options:
+        - label: Anything I attached is mine to share and has no personal details in it.
+          required: true
