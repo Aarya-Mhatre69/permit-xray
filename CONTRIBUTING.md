@@ -9,7 +9,7 @@ npm test
 python serve.py
 ```
 
-Then open http://localhost:5211. On Mac or Linux the command is `python3 serve.py`. It prints nothing while it runs.
+Open the printed URL (http://127.0.0.1:5211/ by default). On Mac or Linux the command is `python3 serve.py`. If the port is busy, follow the suggested command to use another port.
 
 New here? Pick a [good first issue](https://github.com/Aarya-Mhatre69/permit-xray/labels/good%20first%20issue) and comment on it so two people don't do the same work.
 

@@ -96,7 +96,7 @@ cd permit-xray
 python serve.py
 ```
 
-Open http://localhost:5211. On Mac or Linux, use `python3`. Tests need Node 22 or newer: `npm test`.
+Open the printed URL (http://127.0.0.1:5211/ by default). If the port is busy, try `python serve.py 5300`. On Mac or Linux, use `python3`. Tests need Node 22 or newer: `npm test`.
 
 The tests draw a correct house, plant one mistake at a time, and require exactly that mistake to be found, and fixed where a repair exists. The house is also turned, drawn in millimetres and feet, and shuffled. A hundred houses with randomly placed doors and windows are repaired too, and a separate audit checks that no opening ends up inside a wall.
 
