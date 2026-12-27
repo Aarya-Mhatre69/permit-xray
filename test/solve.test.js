@@ -185,3 +185,11 @@ test('refusals say what really happened', () => {
   const { s } = go(house({ narrowBath: true }));
   assert.equal(s.refused['it would break another rule'], undefined);
 });
+
+test('repairs shallow stair steps', () => {
+  const { d, s, after } = go(change({}, g => {
+    for (const f of g.flights) f.box[2] = f.box[0] + f.n * 0.2;
+  }));
+  assert.ok(look(d.entities, d.skipped, R).fails.some(x => x.rule === 'tread'));
+  assert.deepEqual(after.fails.map(x => x.title), [], JSON.stringify(s.refused));
+});
