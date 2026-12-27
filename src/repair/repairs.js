@@ -82,6 +82,33 @@ const REPAIRS = {
     }
     return [merge(`Add ${extra} step${extra > 1 ? 's' : ''} so the stairs climb more gently`, 2 + extra, [sheet.done()], { level: floor.level })];
   },
+
+tread({ entities, floor, rules }) {
+    const sheet = new Sheet(entities, floor), target = rules.tread.min, out = floor.flights[0].u;
+    let changed = false;
+    for (const flight of floor.flights) {
+      const steps = flight.treads.length, have = flight.treads.reduce((sum, t) => sum + t, 0);
+      const short = flight.treads.some(t => t < target - 0.004);
+      if (!short || !steps) continue;
+      const along = flight.poly.map(p => dot(p, out)), start = Math.min(...along), end = Math.max(...along);
+      const len = end - start, need = steps * target, by = roundUp(need - len);
+      if (by <= 0) continue;
+      const scale = (len + by) / len;
+      const move = p => {
+        const s = dot(p, out);
+        return s > start + 0.004 ? add(p, out, (s - start) * (scale - 1)) : p;
+      };
+      for (const item of sheet.on(/stair/i)) {
+        if (!/dir|arrow/i.test(item.layer) && inside(mid(item.pts[0], item.pts[item.pts.length >> 1]), flight.poly)) {
+          sheet.move(item, move);
+        }
+      }
+      changed = true;
+    }
+    if (!changed) return [];
+    return [merge(`Deepen the stair steps to ${cm(target)}`, 2, [sheet.done()], { level: floor.level })];
+  },
+
   parapet({ entities, finding, rules }) {
     const to = finding.high ? rules.parapet.max : rules.parapet.min;
     return note(entities, /PARAPET/, to, `${finding.high ? 'Lower' : 'Raise'} the roof parapet to ${to.toFixed(2)} m`);
